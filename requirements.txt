@@ -1,0 +1,8 @@
+stable-baselines3
+sb3-contrib
+dronekit
+pymavlink
+pyproj
+gym
+numpy
+torch

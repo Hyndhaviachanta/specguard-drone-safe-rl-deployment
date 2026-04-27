@@ -1,0 +1,13 @@
+PX4 build completed successfully.
+
+PX4 launched using:
+PX4_SYS_AUTOSTART=10016 ./build/px4_sitl_default/bin/px4
+
+PX4 reached:
+Simulator connected on TCP port 4560
+Ready for takeoff!
+
+AirSim launched successfully, but Linux AirSim runtime crashed under WSL with Unreal Engine Vulkan renderer error.
+
+Final issue:
+AirSim crash caused PX4 simulator timeout and DroneKit heartbeat timeout.
